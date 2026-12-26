@@ -1,0 +1,1 @@
+export default {"admins":["kd686191@gmail.com","diludiplai@gmail.com"],"firebase":{"apiKey":"AIzaSyC6SFOz4w1L4ZjZPsYSnZMPDzKz5OjcstU","authDomain":"pixel-motion-lab.firebaseapp.com","projectId":"pixel-motion-lab","storageBucket":"pixel-motion-lab.firebasestorage.app","messagingSenderId":"1076752710876","appId":"1:1076752710876:web:49dcf81441531753a60819"}};
